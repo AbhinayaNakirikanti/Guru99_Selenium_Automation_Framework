@@ -1,0 +1,6 @@
+
+selenium
+pytest
+openpyxl
+python-dotenv
+webdriver-manager
